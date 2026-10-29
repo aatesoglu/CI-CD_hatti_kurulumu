@@ -1,0 +1,6 @@
+# Tüm metin dosyalarında satır sonunu LF olarak tut (Docker/Linux uyumu)
+* text=auto eol=lf
+
+# İkili dosyalara dokunma
+*.png binary
+*.jpg binary
