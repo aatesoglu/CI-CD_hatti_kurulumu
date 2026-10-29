@@ -1,0 +1,22 @@
+# Python derleme dosyaları
+__pycache__/
+*.py[cod]
+
+# pytest önbelleği
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sanal ortamlar
+venv/
+.venv/
+env/
+
+# Gizli ortam değişkenleri
+.env
+
+# Editör / işletim sistemi dosyaları
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
