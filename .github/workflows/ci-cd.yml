@@ -28,4 +28,19 @@ jobs:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - run: curl -fsS -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
+      - name: Render'a dagitimi tetikle
+        run: curl -fsS -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
+
+      - name: Smoke test
+        run: |
+          sleep 90
+          for i in $(seq 1 10); do
+            if curl -fsS https://ci-cd-hatti-kurulumu.onrender.com/health | grep -q "ok"; then
+              echo "Smoke test basarili"
+              exit 0
+            fi
+            echo "Deneme $i basarisiz, 30 saniye sonra tekrar"
+            sleep 30
+          done
+          echo "Site 10 denemede cevap vermedi"
+          exit 1
