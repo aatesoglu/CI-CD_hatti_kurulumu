@@ -25,7 +25,7 @@ def create_app():
 
     @app.get("/health")
     def health():
-        return jsonify(status="ok"), 200
+        return jsonify(status="bozuk"), 200
 
     @app.get("/tasks")
     def list_tasks():
