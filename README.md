@@ -6,7 +6,7 @@
 **Hazırlayan:** Azra ATEŞOĞLU – 231118063\
 **Danışman:** Enes ÇELİK\
 **Canlı uygulama:** https://ci-cd-hatti-kurulumu.onrender.com/health \
-**Demo videosu:** _video bağlantısı buraya eklenecek_
+**Demo videosu:** [_video bağlantısı buraya eklenecek_](https://youtu.be/imAD-JLU-Ow)
 
 ---
 
